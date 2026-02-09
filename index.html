@@ -1,0 +1,439 @@
+      
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <!-- Meta tags for social media banners, these should be filled in appropriatly as they are your "business card" -->
+  <!-- Replace the content tag with appropriate information -->
+  <meta name="description" content="DESCRIPTION META TAG">
+  <meta property="og:title" content="SOCIAL MEDIA TITLE TAG"/>
+  <meta property="og:description" content="SOCIAL MEDIA DESCRIPTION TAG TAG"/>
+  <meta property="og:url" content="URL OF THE WEBSITE"/>
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X630-->
+  <meta property="og:image" content="static/image/your_banner_image.png" />
+  <meta property="og:image:width" content="1200"/>
+  <meta property="og:image:height" content="630"/>
+
+
+  <meta name="twitter:title" content="TWITTER BANNER TITLE META TAG">
+  <meta name="twitter:description" content="TWITTER BANNER DESCRIPTION META TAG">
+  <!-- Path to banner image, should be in the path listed below. Optimal dimenssions are 1200X600-->
+  <meta name="twitter:image" content="static/images/your_twitter_banner_image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Keywords for your paper to be indexed by-->
+  <meta name="keywords" content="KEYWORDS SHOULD BE PLACED HERE">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <title>Hydra-Nav | ByteDance</title>
+  <link rel="icon" type="image/x-icon" href="static/images/bytedance.ico">
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+  rel="stylesheet">
+
+  <link rel="stylesheet" href="static/css/bulma.min.css">
+  <link rel="stylesheet" href="static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+  href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="static/css/index.css">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://documentcloud.adobe.com/view-sdk/main.js"></script>
+  <script defer src="static/js/fontawesome.all.min.js"></script>
+  <script src="static/js/bulma-carousel.min.js"></script>
+  <script src="static/js/bulma-slider.min.js"></script>
+  <script src="static/js/index.js"></script>
+</head>
+<body>
+
+
+  <section class="hero">
+    <div class="hero-body">
+      <div class="container is-max-desktop">
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <h1 class="title is-1 publication-title">Hydra-Nav: Object Navigation via Adaptive Dual-Process Reasoning</h1>
+            <div class="is-size-5 publication-authors">
+              <!-- Paper authors -->
+              <span class="author-block">
+                Zixuan Wang<sup>1, 2</sup>,</span>
+                <span class="author-block">
+                  Huang Fang<sup>1</sup>,</span>
+                  <span class="author-block">
+                    Shaoan Wang<sup>1, 3</sup>,</span>
+
+                  </div>
+
+                  <div class="is-size-5 publication-authors">
+                    <!-- Paper authors -->
+                    <span class="author-block">
+                      Yuanfei Luo<sup>1</sup>,</span>
+                      <span class="author-block">
+                        Heng Dong<sup>1</sup>,</span>
+                        <span class="author-block">
+                          Wei Li<sup>1, &dagger;</sup>,</span>
+                          <span class="author-block">
+                            Yiming Gan<sup>4, &dagger;</sup></span>
+                        </div>
+
+
+
+                  <div class="is-size-6 publication-authors">
+                    <!-- <span class="author-block">Institution Name<br>Conference name and year</span> -->
+                    <span class="author-block">
+                      <sup>1</sup>ByteDance Seed&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                      <sup>2</sup>CASIA&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                      <sup>3</sup>PKU&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                      <sup>4</sup>ICT&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+                    </span>
+                  </div>
+
+                  <div class="is-size-5 publication-authors">
+                    <span class="eql-cntrb"><small><sup>&dagger;</sup>Corresponding Authors</small></span>
+                    <span class="eql-cntrb">
+                      <small><br>
+                        <strong>Correspondence:</strong> 
+                        <a href="mailto:liwei.85@bytedance.com">liwei.85@bytedance.com</a>, <a href="mailto:ganyiming@ict.ac.cn">ganyiming@ict.ac.cn</a>
+                      </small>
+                    </span>
+                  </div>
+
+
+            <div class="column has-text-centered">
+              <div class="publication-links">
+                <!-- Arxiv PDF link -->
+                <span class="link-block">
+                  <a href="" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                    </span>
+                    <span>Paper</span>
+                  </a>
+                </span>
+
+                <!-- Arxiv PDF link -->
+                <!-- <span class="link-block">
+                  <a href="https://www.youtube.com/embed/-uEDN31Ne_Y" target="_blank" class="external-link button is-normal is-rounded is-dark">
+                    <span class="icon">
+                      <i class="fab fa-github"></i>
+                    </span>
+                    <span>Code</span>
+                  </a>
+                </span> -->
+
+            <!-- ArXiv abstract Link -->
+            <span class="link-block">
+              <a href="" target="_blank"
+                class="external-link button is-normal is-rounded is-dark">
+                <span class="icon">
+                  <i class="ai ai-arxiv"></i>
+                </span>
+                <span>arXiv</span>
+              </a>
+            </span>
+
+                          
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Paper abstract -->
+<section class="section hero">
+  <div class="container is-max-desktop" style="margin: 0 auto;">
+    <div class="columns is-centered has-text-centered">
+      <div class="column" style="width: 100%;">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            While large vision-language models (VLMs) show promise for object goal navigation, current methods still struggle with low success rates and inefficient localization of unseen objects—failures primarily attributed to weak temporal-spatial reasoning. Meanwhile, recent attempts to inject reasoning into VLM-based agents improve success rates but incur substantial computational overhead. To address both the ineffectiveness and inefficiency of existing approaches, we introduce <strong>Hydra-Nav</strong>, a unified VLM architecture that adaptively switches between a deliberative "slow system" for analyzing exploration history and formulating high-level plans, and a reactive "fast system" for efficient execution. We train <strong>Hydra-Nav</strong> through a three-stage curriculum: (i) spatial-action alignment to strengthen trajectory planning, (ii) memory-reasoning integration to enhance temporal-spatial reasoning over long-horizon exploration, and (iii) iterative rejection fine-tuning to enable selective reasoning at critical decision points. Extensive experiments demonstrate that <strong>Hydra-Nav</strong> achieves state-of-the-art performance on the HM3D, MP3D, and OVON benchmarks, outperforming the second-best methods by 11.1%, 17.4%, and 21.2%, respectively. Furthermore, we introduce SOT (Success weighted by Operation Time), a new metric to measure search efficiency across VLMs with varying reasoning intensity. Results show that adaptive reasoning significantly enhances search efficiency over fixed-frequency baselines. 
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- End paper abstract -->
+
+<section class="section is-light results" id="results-carousel-sec">
+  <div class="container is-max-desktop">
+      <div class="has-text-centered results-head">
+          <h2 class="title is-3">Simulation Visualization Results</h2>
+      </div>
+      <div class="results-card">
+      <div id="results-carousel" class="carousel results-carousel">
+          
+          <div class="item item-jingyuan">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/1.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-long">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/2.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-long">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/3.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-dog">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/4.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-dark">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/5.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-grass">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/6.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+
+      </div>
+      </div>
+  </div>
+</section>
+
+
+<section class="section is-light results" id="results-carousel-sec">
+  <div class="container is-max-desktop">
+      <div class="has-text-centered results-head">
+          <h2 class="title is-3">Real-world Experiments</h2>
+      </div>
+      <div class="results-card">
+      <div id="results-carousel" class="carousel results-carousel">
+          
+          <div class="item item-jingyuan">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/plant.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-long">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/stair.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+          
+          <div class="item item-long">
+          <div class="media-frame">
+              <video autoplay controls muted loop playsinline preload="metadata">
+              <source src="./static/images/hydra_nav_video/trash_bin.mp4" type="video/mp4">
+              </video>
+          </div>
+          </div>
+
+      </div>
+      </div>
+  </div>
+  </section>
+
+
+<section class="hero is-small">
+  <div class="hero-body">
+  <div class="container">
+    <div class="container has-text-centered">
+      <h2 class="title is-3">Overview of Hydra-Nav</h2>
+
+      <div style="background-color: #f0f0f0; 
+            padding: 12px; 
+            border-radius: 6px; 
+            max-width: 900px; 
+            margin: 0 auto; 
+            box-sizing: border-box;
+            text-align: left;">
+          <h2 class="title is-5" style="margin-bottom: 8px;">
+              <strong>Key Features of Hydra-Nav:</strong>
+          </h2>
+          <ul style="list-style: none; padding-left: 0; margin: 0;">
+            <li style="margin: 2px; padding: 0; line-height: 1.5;">
+                🌟&nbsp;<strong>Adaptive Dual-Process Reasoning</strong>. 
+                Hydra-Nav is a unified VLM architecture that mimics human cognition by adaptively switching between a deliberative "slow system" (for analyzing exploration history and high-level planning) and a reactive "fast system" (for efficient low-level execution), balancing high success rates with computational efficiency.
+            </li>
+            <li style="margin: 2px; padding: 0; line-height: 1.5;">
+                🌟&nbsp;<strong>Three-Stage Curriculum Learning</strong>. 
+                We propose a progressive training pipeline: (i) spatial-action alignment to strengthen trajectory planning; (ii) memory-reasoning integration to enhance temporal-spatial reasoning over long horizons; and (iii) iterative rejection fine-tuning (IRFT) to enable the agent to autonomously learn <em>when</em> to trigger for reasoning.
+            </li>
+            <li style="margin: 2px; padding: 0; line-height: 1.5;">
+                🌟&nbsp;<strong>SOTA Performance & Efficiency</strong>. 
+                Hydra-Nav achieves state-of-the-art results on HM3D, MP3D, and OVON benchmarks, outperforming second-best methods by 11.1%, 17.4%, and 21.2% respectively. It also demonstrates significantly improved search efficiency under the new SOT (Success weighted by Operation Time) metric.
+            </li>
+          </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="container has-text-centered">
+      <h2 class="title is-3">Architecture of Hydra-Nav</h2>
+      <div style="text-align: left; max-width: 900px; margin: 0 auto; line-height: 1.6;">   
+        <p style="margin-bottom: 15px;">
+          As illustrated in Figure 1, Hydra-Nav unifies high-level planning and low-level control within a single VLM architecture.
+        </p>
+        
+        <ul style="list-style-type: disc; margin-left: 20px;">
+           <li style="margin-bottom: 10px;">
+               <strong>🐢 Slow System (Deliberative Reasoning):</strong> 
+               The cycle initiates here. The model analyzes the global history and constructs a structured long-term memory. It generates a detailed Chain-of-Thought (CoT) reasoning to formulate a high-level navigation plan.
+           </li>
+           <li style="margin-bottom: 10px;">
+               <strong>🐇 Fast System (Reactive Execution):</strong> 
+               Responsible for efficient execution. Crucially, it is guided by the reasoning generated by the slow system (injected as the system prompt). It operates as a multi-turn dialogue to autoregressively decode low level meta actions that strictly follow the high-level plan.
+           </li>
+           <li>
+               <strong>🔄 Adaptive Switching:</strong> 
+               The transition is self-triggered. When the agent completes a sub-goal or the current observation invalidates the existing plan (e.g., getting stuck), it outputs a special <code>obs</code> token to trigger the slow system for reasoning.
+           </li>
+        </ul>
+     </div>
+
+    </div>
+  </div>
+  </div>
+</section>
+
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <img src="static/images/hydra_nav_images/framework.png" 
+          alt="Teaser Image"
+          style="width: 100%; height: auto; display: block; margin: 0 auto;">
+
+      <h2 class="subtitle has-text-centered">
+        <br>
+        <strong>Figure 1.</strong> The architecture of Hydra-Nav. Hydra-Nav receives user instruction, long-term memory, and previous image-action pairs, then outputs reasoning (optionally) and meta-actions. Hydra-Nav adaptively switches between the fast and slow systems by outputting the special transition token obs.
+      </h2>
+    </div>
+  </div>
+</section>
+
+<section class="hero is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div class="container has-text-centered">
+        <h2 class="title is-3">Evaluation Results</h2>
+        
+        <div style="text-align: left; max-width: 900px; margin: 0 auto; line-height: 1.6;">   
+          We evaluate Hydra-Nav on three standard benchmarks: HM3D and MP3D for object goal navigation, and OVON for open-vocabulary object navigatiosks. Following standard protocols, we report performance using success Rate (SR) and Success weighted by Path Length (SPL).
+        </div>
+        
+        <br>
+        
+        <img src="./static/images/hydra_nav_images/results.png" alt="MY ALT TEXT" style="max-width: 900px; width: 100%; height: auto; margin: 0 auto;"/>
+        
+        <h2 class="subtitle has-text-centered is-size-6" style="max-width: 900px; margin: 0 auto;">
+          <br> <strong>Table 1.</strong> Comparison with state-of-the-art methods on HM3D, MP3D, and OVON benchmarks. The attributes denote: <strong>Low</strong>: low-level action output, <strong>High</strong>: high-level planning/action output, <strong>Dual</strong>: dual-system architecture. <strong>RGB</strong>: uses RGB observations. <strong>Depth</strong>: uses Depth observations. The <strong>best</strong> and <span style="text-decoration: underline;">second best</span> results are denoted by <strong>bold</strong> and <span style="text-decoration: underline;">underline</span>.
+        </h2>
+        
+
+        <br>
+        
+        <img src="./static/images/hydra_nav_images/SOT_three.png" alt="MY ALT TEXT" style="max-width: 900px; width: 100%; height: auto; margin: 0 auto;"/>
+        
+        <h2 class="subtitle has-text-centered is-size-6" style="max-width: 900px; margin: 0 auto;">
+          <br> <strong>Figure 2.</strong> Performance analysis of multi-turn IRFT across different benchmarks.
+        </h2>
+
+        <br>
+        
+        <img src="./static/images/hydra_nav_images/reasoning_freq.png" alt="MY ALT TEXT" style="max-width: 900px; width: 100%; height: auto; margin: 0 auto;"/>
+        
+        <h2 class="subtitle has-text-centered is-size-6" style="max-width: 900px; margin: 0 auto;">
+          <br> <strong>Figure 3.</strong> Reasoning Frequency analysis of multi-turn IRFT across different.
+        </h2>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<div style="background-color: #f0f0f0; 
+            padding: 12px; 
+            border-radius: 6px; 
+            max-width: 900px;
+            margin: 0 auto;">   
+  <h2 class="title is-5" style="margin-bottom: 8px;">
+      <strong>Results</strong>
+  </h2>
+  <ul style="list-style: none; padding-left: 0; margin: 0;">
+    <li style="margin: 2px; padding: 0; line-height: 1.5;">🌟&nbsp;<strong>Robust Zero-Shot Generalization.</strong> Hydra-Nav achieves a +21.1% gain on the challenging OVON Val-Unseen benchmark, effectively leveraging VLM knowledge and reasoning capability to handle unseen objects without prior training.</li>
+    <li style="margin: 2px; padding: 0; line-height: 1.5;">🌟&nbsp;<strong>Effective Curriculum Learning.</strong> Hydra-Nav validates a three-stage pipeline (Base &rarr; SFT &rarr; IRFT) that integrates temporal-spatial reasoning and memory, boosting performance by 33.1% on HM3D during the SFT stage.</li>
+    <li style="margin: 2px; padding: 0; line-height: 1.5;">🌟&nbsp;<strong>Cost-Efficient Adaptive Reasoning.</strong> Unlike existing VLM agents that trigger reasoning at every step (dense reasoning), Hydra-Nav activates "slow thinking" only at critical stagnation points. This selective mechanism reduces reasoning frequency to just 3.0% of per-step baselines while doubling the SOT.</li>
+  </ul>
+</div>
+
+<!--BibTex citation -->
+  <section class="section" id="BibTeX">
+    <div class="container is-max-desktop content">
+      <h2 class="title">BibTeX</h2>
+      <pre><code>
+        
+      </code></pre>
+    </div>
+</section>
+<!--End BibTex citation -->
+
+
+  <!-- <footer class="footer">
+  <div class="container">
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+
+          <p>
+            This page was built using the <a href="https://github.com/eliahuhorwitz/Academic-project-page-template" target="_blank">Academic Project Page Template</a> which was adopted from the <a href="https://nerfies.github.io" target="_blank">Nerfies</a> project page.
+            You are free to borrow the source code of this website, we just ask that you link back to this page in the footer. <br> This website is licensed under a <a rel="license"  href="http://creativecommons.org/licenses/by-sa/4.0/" target="_blank">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</footer> -->
+
+<!-- Statcounter tracking code -->
+  
+<!-- You can add a tracker to track page visits by creating an account at statcounter.com -->
+
+    <!-- End of Statcounter Code -->
+
+  </body>
+  </html>
+
+    
